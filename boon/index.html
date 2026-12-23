@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BOON Barista&#x27;s — Oirsbeek</title>
+<meta name="description" content="Cappuccino, huisgemaakt gebak en een terras in het centrum van Oirsbeek.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ribbon{position:fixed;top:14px;right:14px;z-index:50;background:var(--acc);color:var(--bg);font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px;opacity:.92}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(18px,5vw,56px);position:relative;z-index:10}
+.brand{font-family:var(--disp);font-size:22px;letter-spacing:.01em;text-decoration:none;font-weight:700}
+nav{display:flex;gap:22px;font-size:14px}
+nav a{text-decoration:none;opacity:.75}nav a:hover{opacity:1}
+.mini{font-size:13px;text-decoration:none;border:1px solid var(--line);padding:8px 14px;border-radius:99px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:0;min-height:74vh;align-items:stretch}
+.hero-copy{padding:clamp(20px,5vw,64px) clamp(18px,5vw,56px) 46px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.kicker{font:600 11.5px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+h1{font-family:var(--disp);font-weight:700;font-size:clamp(46px,7.6vw,112px);line-height:.94;margin:0;letter-spacing:-.015em}
+.lede{font-size:clamp(17px,1.7vw,23px);line-height:1.4;margin:0;max-width:34ch;color:var(--ink)}
+.rating{display:flex;align-items:baseline;gap:12px;font-size:15px;color:var(--mut)}
+.rating b{font-size:23px;color:var(--ink)}
+.rating .star{color:var(--acc);font-size:23px}
+.ctarow{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14.5px;padding:14px 22px;border-radius:99px;border:1px solid var(--acc)}
+.btn.solid{background:var(--acc);color:var(--bg)}
+.btn.ghost{border-color:var(--line);color:var(--ink)}
+.hero-art{margin:0;position:relative;overflow:hidden;min-height:340px;background:linear-gradient(135deg,var(--acc),var(--card) 70%)}
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.02)}
+.hero-art.cssart{background:
+  radial-gradient(circle at 78% 18%, color-mix(in srgb,var(--acc) 55%, transparent) 0 22%, transparent 23%),
+  radial-gradient(circle at 28% 76%, color-mix(in srgb,var(--acc) 30%, transparent) 0 30%, transparent 31%),
+  linear-gradient(135deg,var(--card),var(--bg))}
+.hero-art.cssart:after{content:attr(data-glyph);position:absolute;right:4%;bottom:-8%;font-family:var(--disp);font-size:clamp(180px,26vw,430px);line-height:.8;color:var(--acc);opacity:.16}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:20px clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:2px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{font-family:var(--disp);font-size:clamp(26px,3vw,42px);line-height:1}
+.stats span{font-size:12.5px;color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+.section{padding:clamp(44px,6vw,92px) clamp(18px,5vw,56px);border-bottom:1px solid var(--line)}
+.section.alt{background:var(--card)}
+.wrap{max-width:1120px;margin:0 auto}
+h2{font-family:var(--disp);font-weight:700;font-size:clamp(30px,4vw,56px);line-height:1.02;margin:8px 0 18px;letter-spacing:-.01em}
+.big{font-size:clamp(17px,1.55vw,21px);line-height:1.6;max-width:70ch;color:var(--ink)}
+.feats{list-style:none;display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:22px 0 0}
+.feats li{border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;display:flex;gap:10px;align-items:baseline;background:var(--bg)}
+.chip b{font-family:var(--disp);font-size:24px;line-height:1;color:var(--acc)}
+.fine{color:var(--mut);font-size:13px;margin-top:14px}
+blockquote{font-family:var(--disp);font-size:clamp(22px,2.8vw,40px);line-height:1.2;margin:10px 0 12px;max-width:24ch;font-style:italic}
+cite{font-style:normal;color:var(--mut);font-size:14px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.addr p{font-size:18px;line-height:1.5;margin:0 0 10px}
+.addr a{text-decoration:none;border-bottom:1px solid var(--acc)}
+.hours{border-collapse:collapse;width:100%;font-size:15px}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:var(--mut)}
+.hours tr.closed td:last-child{color:var(--acc);opacity:.85}
+footer{padding:26px clamp(18px,5vw,56px);font-size:12px;color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero-art{min-height:260px;order:-1}nav{display:none}.visit{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.stats div{padding:14px 12px}}
+:root{--bg:#f4ece1;--ink:#33241a;--mut:#7d6a58;--acc:#8a5a36;--card:#fffaf3;--line:#e4d5c2;--disp:'DM Serif Display', Georgia, serif;--sans:'Inter', system-ui, sans-serif}</style></head>
+<body>
+<div class="ribbon">Conceptwebsite</div>
+<header><a class="brand" href="#">BOON Barista&#x27;s</a>
+<nav><a href="#over">Over</a><a href="#cijfers">Cijfers</a><a href="#menu">Menu</a><a href="#bezoek">Bezoek</a></nav>
+<a class="mini" href="tel:+31464422216">+31464422216</a></header>
+<main>
+<section class="hero"><div class="hero-copy">
+<div class="kicker">Oirsbeek · koffiebar</div>
+<h1>BOON Barista&#x27;s</h1>
+<p class="lede">Cappuccino, huisgemaakt gebak en een terras in het centrum van Oirsbeek.</p>
+<div class="rating"><span class="star">★</span><b>4.6</b><span>279 Google-reviews</span></div>
+<div class="ctarow"><a class="btn solid" href="tel:+31464422216">Bel BOON</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=50.95004527,5.90822897" target="_blank" rel="noopener">Route</a></div>
+</div>
+<figure class="hero-art " data-glyph="B"><img src="img/stock1.jpg" alt="BOON Barista&#x27;s"></figure>
+</section>
+<section class="stats" id="cijfers">
+<div><b>4.6</b><span>Google-score</span></div><div><b>279</b><span>recensies</span></div><div><b>#1</b><span>van de Oirsbeek-lijst</span></div>
+</section>
+<section class="section" id="over"><div class="wrap">
+<div class="kicker">Over BOON Barista&#x27;s</div><h2>Wie we zijn</h2>
+<p class="big">BOON Barista&#x27;s is de koffiebar van Oirsbeek: verse koffie, huisgemaakt gebak, een terras en een rustige, stijlvolle sfeer. Gasten noemen de cappuccino en het gebak het meest — 4,6 uit 279 recensies.</p>
+<ul class="feats"><li>koffie &amp; patisserie</li><li>terras</li><li>wifi</li><li>honden welkom</li><li>rolstoeltoegankelijk</li></ul>
+</div></section>
+<section class="section" id="menu"><div class="wrap">
+<div class="kicker">Wat gasten noemen</div><h2>Uit de keuken</h2>
+<div class="chips"><div class="chip"><b>15</b><span>gebak</span></div><div class="chip"><b>13</b><span>cappuccino</span></div><div class="chip"><b>10</b><span>personeel</span></div></div>
+<p class="fine">Samengesteld uit de onderwerpen die het vaakst terugkomen in Google-recensies.</p></div></section>
+
+<section class="section alt" id="bezoek"><div class="wrap">
+<div class="kicker">Bezoek</div><h2>Kom langs</h2>
+<div class="visit"><div class="addr">
+<p>Raadhuisstraat 29<br>6438 GZ Oirsbeek</p>
+<p><a href="tel:+31464422216">+31464422216</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=50.95004527,5.90822897" target="_blank" rel="noopener">Route in Google Maps →</a></p>
+
+</div>
+<table class="hours"><tr><td>maandag</td><td>10:00–18:00</td></tr><tr class="closed"><td>dinsdag</td><td>gesloten</td></tr><tr class="closed"><td>woensdag</td><td>gesloten</td></tr><tr><td>donderdag</td><td>10:00–18:00</td></tr><tr><td>vrijdag</td><td>10:00–21:00</td></tr><tr><td>zaterdag</td><td>10:00–18:00</td></tr><tr><td>zondag</td><td>10:00–18:00</td></tr></table></div>
+</div></section>
+</main>
+<footer><span>BOON Barista&#x27;s · Oirsbeek</span><span>Conceptwebsite — voorstel, nog niet officieel. Stockfoto&#x27;s: Openverse (CC0).</span></footer>
+</body></html>
